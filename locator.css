@@ -1,0 +1,11 @@
+.leaflet-control-locate a .leaflet-control-locate-location-arrow {
+  background-image: url("Aero-removebg-preview.png");
+  background-size: 10;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: transparent; /* Overrides the default mask color */
+  width: 16px;
+  height: 16px;
+  margin: 7px;
+  display: url(Aero-removebg-preview.png);
+}
